@@ -1,0 +1,2 @@
+Implementacja narzędzia (translatora binarnego), które pozwoli uruchomić plik wykonywalny dla architektury ARM Cortex-M na procesorze o innej architekturze. Narzędzie powinno na wejściu przyjąć plik wykonywalny w formacie ELF i rozpocząć jego wykonywanie. Niedopuszczalne jest interpretowanie pliku wyjściowego. Kod maszynowy z pliku wejściowego musi zostać przekształcony na kod maszynowy docelowej architektury, a następnie wykonany.
+
