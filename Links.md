@@ -9,3 +9,4 @@ Other links:
 * [ELF Hello World Tutorial](http://www.cirosantilli.com/elf-hello-world/)
 * [Simplest bare metal program for ARM using QEMU](https://balau82.wordpress.com/2010/02/14/simplest-bare-metal-program-for-arm/)
 * [Building Embedded Linux System with Qemu](http://devarea.com/building-embedded-linux-system-with-qemu/#.XHvDJ9FCdQJ)
+* [ARM assembly tutorial](https://azeria-labs.com/writing-arm-assembly-part-1/)
