@@ -5,8 +5,7 @@
 # Binary decoding/encoding
 1. [Encoding and decoding ARM instructions to/ from binary](https://stackoverflow.com/questions/42374733/encoding-and-decoding-arm-instructions-to-from-binary)
 2. [Binary Encoding](https://webassembly.org/docs/binary-encoding/)
-
-2. [Hex to Arm converter](http://armconverter.com/hextoarm/)
+3. [Hex to Arm converter](http://armconverter.com/hextoarm/)
 
 # Some articles about ARM Assembly
 1. [Introduction to ARM Assembly Basics](https://azeria-labs.com/writing-arm-assembly-part-1/?fbclid=IwAR30A0jyDvVkhgxEctqbCd3hjjxPanvhFFjETJm89kOU-yd1cdHIkdLg7nE)
