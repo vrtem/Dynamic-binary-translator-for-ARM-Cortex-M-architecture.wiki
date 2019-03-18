@@ -1,13 +1,18 @@
 # WebAssembly
 1. [An introduction to WebAssemly](https://flaviocopes.com/webassembly/)
-2. []()
-3. []()
-4. []()
-5. [Godbolt](https://godbolt.org/)
+2. [Godbolt](https://godbolt.org/)
 
-# Binary translation
-1. []()
-1. []()
+# Binary decoding/encoding
+1. [Encoding and decoding ARM instructions to/ from binary](https://stackoverflow.com/questions/42374733/encoding-and-decoding-arm-instructions-to-from-binary)
+2. [Binary Encoding](https://webassembly.org/docs/binary-encoding/)
 
-# Binary decoder
+2. [Hex to Arm converter](http://armconverter.com/hextoarm/)
+
+# Some articles about ARM Assembly
+1. [Introduction to ARM Assembly Basics](https://azeria-labs.com/writing-arm-assembly-part-1/?fbclid=IwAR30A0jyDvVkhgxEctqbCd3hjjxPanvhFFjETJm89kOU-yd1cdHIkdLg7nE)
+2. [ARMCortex M Architecture, Intro to Assembly Lecture](http://www.ti.com/lit/ml/swrp141/swrp141.pdf)
+
+# Some articles in Russian lang
+1. [Get to know with WebAssembly](https://habr.com/ru/post/342180
+2. [Start using WebAssembly just with 14 lines of code on JS](https://medium.com/devschacht/daniel-simmons-get-started-with-webassembly-using-only-14-lines-of-javascript-89960df71498)
 
