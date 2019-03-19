@@ -10,6 +10,7 @@ Other links:
 * [Simplest bare metal program for ARM using QEMU](https://balau82.wordpress.com/2010/02/14/simplest-bare-metal-program-for-arm/)
 * [Building Embedded Linux System with Qemu](http://devarea.com/building-embedded-linux-system-with-qemu/#.XHvDJ9FCdQJ)
 * [ARM assembly tutorial](https://azeria-labs.com/writing-arm-assembly-part-1/)
+* [Run C file on ARM](https://stackoverflow.com/questions/46571104/using-the-gnu-toolchain-to-run-arm-c-on-windows-command-line)
 * [CortexM operating systems](https://electronics.stackexchange.com/questions/27594/what-operating-systems-have-been-ported-to-cortex-m3)
 
 ARM sheatsheet:
