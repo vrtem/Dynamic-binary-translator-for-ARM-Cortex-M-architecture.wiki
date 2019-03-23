@@ -18,3 +18,4 @@ ARM cheatsheet:
 
 ### WebAssembly:
 * [Simple introduction to WebAssembly](https://devenv.pl/webassembly-nadciaga-rewolucja/)
+* [Awesome WebAssembly](https://github.com/mbasso/awesome-wasm)
