@@ -17,5 +17,6 @@ ARM cheatsheet:
 ![ARM cheatsheet](https://azeria-labs.com/downloads/cheatsheetv1.3-1920x1080.png)
 
 ### WebAssembly:
-* [Simple introduction to WebAssembly](https://devenv.pl/webassembly-nadciaga-rewolucja/)
+* [Compile C to WebAssembly](https://devenv.pl/webassembly-nadciaga-rewolucja/)
+* [Simple introduction to WebAssembly](https://medium.com/@MadsSejersen/webassembly-the-missing-tutorial-95f8580b08ba)
 * [Awesome WebAssembly](https://github.com/mbasso/awesome-wasm)
