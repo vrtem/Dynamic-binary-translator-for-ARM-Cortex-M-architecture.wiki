@@ -15,3 +15,6 @@ Other links:
 
 ARM cheatsheet:
 ![ARM cheatsheet](https://azeria-labs.com/downloads/cheatsheetv1.3-1920x1080.png)
+
+### WebAssembly:
+* [Simple introduction to WebAssembly](https://devenv.pl/webassembly-nadciaga-rewolucja/)
