@@ -18,5 +18,6 @@ ARM cheatsheet:
 
 ### WebAssembly:
 * [Compile C to WebAssembly](https://devenv.pl/webassembly-nadciaga-rewolucja/)
-* [Simple introduction to WebAssembly](https://medium.com/@MadsSejersen/webassembly-the-missing-tutorial-95f8580b08ba)
+* [Simple introduction to WebAssembly binary](https://medium.com/@MadsSejersen/webassembly-the-missing-tutorial-95f8580b08ba)
+* [Creating a WebAssembly binary and running it in a browser](https://blog.mikaellundin.name/2016/06/19/creating-a-webassembly-binary-and-running-it-in-a-browser.html)
 * [Awesome WebAssembly](https://github.com/mbasso/awesome-wasm)
