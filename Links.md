@@ -22,3 +22,4 @@ ARM cheatsheet:
 * [Creating a WebAssembly binary and running it in a browser](https://blog.mikaellundin.name/2016/06/19/creating-a-webassembly-binary-and-running-it-in-a-browser.html)
 * [Awesome WebAssembly](https://github.com/mbasso/awesome-wasm)
 * [WebAssembly - specification of the binary format](https://github.com/WebAssembly/design/blob/master/BinaryEncoding.md)
+* [Understanding WebAssembly text format](https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format)
