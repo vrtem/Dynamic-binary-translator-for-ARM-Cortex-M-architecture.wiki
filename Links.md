@@ -24,3 +24,7 @@ ARM cheatsheet:
 * [Awesome WebAssembly](https://github.com/mbasso/awesome-wasm)
 * [WebAssembly - specification of the binary format](https://github.com/WebAssembly/design/blob/master/BinaryEncoding.md)
 * [Understanding WebAssembly text format](https://developer.mozilla.org/en-US/docs/WebAssembly/Understanding_the_text_format)
+
+### Tools:
+* [HexEdit](https://hexed.it/)
+* [QEMU](https://www.qemu.org/)
