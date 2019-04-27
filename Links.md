@@ -5,6 +5,7 @@
 * [Cortex M](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0432c/CHDCICDF.html)
 
 ### ARM Cortex-M Assembly:
+* [Thumb instruction set](https://ece.uwaterloo.ca/~ece222/ARM/ARM7-TDMI-manual-pt3.pdf)
 * [ELF Tutorial](https://wiki.osdev.org/ELF_Tutorial)
 * [ELF Hello World Tutorial](http://www.cirosantilli.com/elf-hello-world/)
 * https://balau82.wordpress.com/2010/12/05/using-ubuntu-arm-cross-compiler-for-bare-metal-programming/
