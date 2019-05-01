@@ -14,6 +14,7 @@
 * [ARM assembly tutorial](https://azeria-labs.com/writing-arm-assembly-part-1/)
 * [Run C file on ARM](https://stackoverflow.com/questions/46571104/using-the-gnu-toolchain-to-run-arm-c-on-windows-command-line)
 * [CortexM operating systems](https://electronics.stackexchange.com/questions/27594/what-operating-systems-have-been-ported-to-cortex-m3)
+* [Run a C program bare metal on an ARM Cortex M3](https://jacobmossberg.se/posts/2018/08/11/run-c-program-bare-metal-on-arm-cortex-m3.html)
 
 ARM cheatsheet:
 ![ARM cheatsheet](https://azeria-labs.com/downloads/cheatsheetv1.3-1920x1080.png)
